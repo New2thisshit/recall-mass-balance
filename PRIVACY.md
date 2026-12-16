@@ -25,6 +25,11 @@ that service.
 and no outside services. If a site admin turns on external MCP access, an assistant the admin
 allows can read the same recall figures.
 
+**Logs.** When something fails, the app writes the error to its Forge log so that it can be fixed.
+An error can name a work item or a step. The app does not write recall records, comments or pasted
+text to the log on purpose. A site admin can turn off the maker's access to the logs at
+admin.atlassian.com.
+
 **Deletion.** Remove a recall in the app to delete its stored record. Jira work items stay, because
 they belong to the project. After the app is uninstalled, Atlassian keeps its stored data for a
 limited time and then deletes it, as described in
